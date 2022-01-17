@@ -1,15 +1,15 @@
 # Setting up you map's folder
 In your `Maps` folder, create a new folder for your map.
 # Making the map
-Every custom map is an obj file containing a 2d model of the map. I suggest using [Blender](https://www.blender.org/) to model your map but you can use any 3d modelling program you want.
+Every custom map is an obj file containing a 3d model of the map. I suggest using [Blender](https://www.blender.org/) to model your map but you can use any 3d modelling program you want.
 # Exporting the map
 When you are done modelling, export your map as a .obj file. Put it in the map folder you just made and name it `map.obj`.
 # Extras
-extra info related to map making
+Extra info related to map making
 ### Ladders
-Adding "ladder" to the name of any object in blender will make it a ladder.
+Adding `ladder` to the name of any object in blender will make it a ladder.
 Ladders in Crab Game only go in one specific direction, and this direction is based on the rotation of the ladder. Unfortunately, rotating objects in blender does not change this, as rotation in blender is separate from rotation in unity. to fix this, you need extra keywords in the object's name to specify how much to rotate the ladder once it gets placed ingame. These are: `flip` to rotate 180 degrees, and `rot90` to rotate 90 degrees. `rot90` is used to make sure the ladder is on the right axis, and you use `flip` if the ladder controls are backwards.
 ### Tires
-Adding "tire" to the name of any object in blender will make it a tire ingame. You can make these any size but I suggest making them at least 1 unit tall so that the player can tire jump.
+Adding `tire` to the name of any object in blender will make it a tire ingame. You can make these any size but I suggest making them at least 1 unit tall so that the player can tire jump.
 ### Thumbnail
 By default your map will have a simple white rectangle as it's button in the map selection menu. you can change this by adding a `map.png` to the map's folder.
