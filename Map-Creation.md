@@ -1,4 +1,4 @@
-# Setting up you map's folder
+# Setting up your map's folder
 In your `Maps` folder, create a new folder for your map.
 # Making the map
 Every custom map is an obj file containing a 3d model of the map. I suggest using [Blender](https://www.blender.org/) to model your map but you can use any 3d modelling program you want.
