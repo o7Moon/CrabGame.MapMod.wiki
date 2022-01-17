@@ -13,3 +13,6 @@ Ladders in Crab Game only go in one specific direction, and this direction is ba
 Adding `tire` to the name of any object in blender will make it a tire ingame. You can make these any size but I suggest making them at least 1 unit tall so that the player can tire jump.
 ### Thumbnail
 By default your map will have a simple white rectangle as it's button in the map selection menu. you can change this by adding a `map.png` to the map's folder.
+
+### an Example
+There is an example map that uses all the features of the mod, you can get the .blend file [here](https://github.com/o7Moon/CrabGame.MapMod/blob/main/Examples/testmap.blend) and the exported map folder [here](https://github.com/o7Moon/CrabGame.MapMod/tree/main/Examples/TestMap).
