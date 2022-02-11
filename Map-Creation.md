@@ -42,3 +42,4 @@ By default your map will have a simple white rectangle as it's button in the map
 The `map.config` file contains extra info about the map:
 - if `allObjectsTextured` is in the config then us mappings will be applied to all objects. This can make map loading very slow so its recommended to add `textured` to just the objects you want textures on instead.
 - `size[]` determines the amount of players needed for the map to be played. Options are: `small`, `medium`, `large`, or `any`.
+- `modes[]` defines which modes support your map. As long as a mode’s name is in here (in lowercase) then that mode will support your map. Examples are: `modes[bomb tag hat king]` for bomb tag, tag, and hat king, and `modes[race]` for race.
