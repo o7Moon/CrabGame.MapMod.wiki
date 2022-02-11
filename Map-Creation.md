@@ -37,3 +37,8 @@ These objects got at the end of race maps and any player inside the collider is 
 as long as you have "material groups" selected in the blender export window, solid color materials will be exported to `map.mtl`. You can also use textures, but you will need to add `textured` to an object’s name for textures to apply correctly.
 ### Thumbnail
 By default your map will have a simple white rectangle as it's button in the map selection menu. you can change this by adding a `map.png` to the map's folder.
+
+# Map config
+The `map.config` file contains extra info about the map:
+- if `allObjectsTextured` is in the config then us mappings will be applied to all objects. This can make map loading very slow so its recommended to add `textured` to just the objects you want textures on instead.
+- `size[]` determines the amount of players needed for the map to be played. Options are: `small`, `medium`, `large`, or `any`.
