@@ -25,6 +25,10 @@ if you add the `nocol` keyword to an object, it will not get a collider, and wil
 rotates the object a certain amount after placing it ingame. Useful for objects like ladders which depend on the ingame rotation value.
 ### `invis`
 Makes an object invisible.
+### ice:
+There are two keywords for ice, `ice1` and `ice2`. ice1 is the ice from red light green light and ice2 is the ice from dodgeball.
+### `spawnzone`
+The object with this name defines the spawn zone of your map. The object gets deleted and other tags don’t apply.
 ### Custom Materials
 as long as you have "material groups" selected in the blender export window, solid color materials will be exported to `map.mtl`. You can also use textures, but you will need to add `textured` to an object’s name for textures to apply correctly.
 ### Thumbnail
