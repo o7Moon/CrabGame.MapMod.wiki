@@ -21,6 +21,10 @@ the outward force can be modified with `bforce[]` and an extra upward force can 
 You can make a spinner by adding `spinner` to the name of an object. By default they rotate 3 degrees every frame but you can change this with `rspeed[]`
 ### nocol
 if you add the `nocol` keyword to an object, it will not get a collider, and will ignore ~~all~~ most other keywords.
+### `rot[]` 
+rotates the object a certain amount after placing it ingame. Useful for objects like ladders which depend on the ingame rotation value.
+### `invis`
+Makes an object invisible.
 ### Custom Materials
 as long as you have "material groups" selected in the blender export window, solid color materials will be exported to `map.mtl`. You can also use textures, but you will need to add `textured` to an object’s name for textures to apply correctly.
 ### Thumbnail
