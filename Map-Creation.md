@@ -26,9 +26,13 @@ rotates the object a certain amount after placing it ingame. Useful for objects 
 ### `invis`
 Makes an object invisible.
 ### ice:
-There are two keywords for ice, `ice1` and `ice2`. ice1 is the ice from red light green light and ice2 is the ice from dodgeball.
+There are two keywords for ice, `ice1` and `ice2`. ice1 is the ice from red light green light and ice2 is the more slippery ice from dodgeball.
 ### `spawnzone`
 The object with this name defines the spawn zone of your map. The object gets deleted and other tags don’t apply.
+### `checkpoint`
+When the player steps on a checkpoint object the spawn zone gets moved above that objects so they respawn on top of it in practice mode.
+### `safezone`
+These objects got at the end of race maps and any player inside the collider is considered finished. You will probably want to add ’invis` to this object as well.
 ### Custom Materials
 as long as you have "material groups" selected in the blender export window, solid color materials will be exported to `map.mtl`. You can also use textures, but you will need to add `textured` to an object’s name for textures to apply correctly.
 ### Thumbnail
