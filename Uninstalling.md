@@ -1,1 +1,1 @@
-I recommend completely disabling all mods before playing multiplayer. To do this, move `winhttp.dll` into a different folder, and move it back to your game folder when you want to re-enable mods.
+You might want to disable or remove mods, to do this, move `BepInEx` and `winhttp.dll` into a different folder, and move them back to your game folder when you want to re-enable mods.
