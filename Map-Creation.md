@@ -1,5 +1,5 @@
 # Setting up your map's folder
-In your `TestMaps` folder, create a new folder for your map. All maps in the `TestMaps` folder get added to the practice menu. The `Maps` folder is only meant for finished maps and only maps in the ’Maps.txt` file get registered when the game starts. With `TestMaps`, you only need to enter practice mode again for the map to show up in UI.
+In your `TestMaps` folder, create a new folder for your map. All maps in the `TestMaps` folder get added to the practice menu. The `Maps` folder is only meant for finished maps and only maps in the `Maps.txt` file get registered when the game starts. With `TestMaps`, you only need to enter practice mode again for the map to show up in UI.
 # Making the map
 Every custom map is an obj file containing a 3d model of the map. I suggest using [Blender](https://www.blender.org/) to model your map but you can use any 3d modelling program you want.
 # Exporting the map
