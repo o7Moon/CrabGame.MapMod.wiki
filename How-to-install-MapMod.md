@@ -1,6 +1,8 @@
-# Installation
-
-1. Install the latest (bleeding edge) BepInEx il2cpp x64 build. Instructions [here](https://docs.bepinex.dev/master/articles/user_guide/installation/unity_il2cpp.html) and downloads [here](https://builds.bepis.io/projects/bepinex_be).
-2. Download MapMod.dll from the [releases page](https://github.com/o7Moon/CrabGame.MapMod/releases).
-3. Put MapMod.dll in BepInEx/plugins in your game folder.
-4. Run the game and enter practice mode to generate the Maps folder.
+# Installation:
+- Download [Bepinex](https://builds.bepinex.dev/projects/bepinex_be/577/BepInEx_UnityIL2CPP_x64_ec79ad0_6.0.0-be.577.zip).
+- Open your game folder (In steam, right click crab game, Manage > Browse local files).
+- extract Bepinex so that all of it's files are in the game folder.
+- run the game once. This will take some time.
+- close the game.
+- download `MapMod.dll` from [Releases](https://github.com/o7Moon/CrabGame.MapMod/releases).
+- move `MapMod.dll` to `(Game Folder from step 2)/BepInEx/plugins/MapMod.dll`.
