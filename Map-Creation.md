@@ -46,5 +46,8 @@ The `map.config` file contains extra info about the map:
 - if `allObjectsTextured` is in the config then uv mappings will be applied to all objects. This can make map loading very slow so if you don't need textures on everything its recommended to add `textured` to just the objects you want textures on instead.
 - `size[]` determines the amount of players needed for the map to be played. Options are: `small`, `medium`, `large`, or `any`.
 - `modes[]` defines which modes support your map. As long as a mode’s name is in here (in lowercase) then that mode will support your map. Examples are: `modes[bomb tag hat king]` for bomb tag, tag, and hat king, and `modes[race]` for race.
+
+not all of the gamemodes work well with mapmod but the full list is:
+`waiting room`, `red light green light`, `king of the hill`, `stepping stones`, `tag`, `hide and seek`, `bomb tag`, `lights out`, `the floor is lava`, `tile drive`,  `hat king`, `race`, `bustling buttons`, `practice`, `death from above`, `block drop`, `snow brawl`, `dodgeball`, `crab fight`
 - `lightingIntensity[]` controls the intensity of the directional light, this is 0.5 by default.
 - `skycolor[]` controls the solid color of the skybox. read about color formatting [here](https://docs.unity3d.com/ScriptReference/ColorUtility.TryParseHtmlString.html)
